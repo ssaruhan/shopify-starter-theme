@@ -1,4 +1,4 @@
-# Papaya Shop — Shopify Theme
+# Shopify Starter Theme
 
 Shopify Online Store 2.0 theme. Vanilla CSS, Web Components (light DOM), ES modules. No build step — Shopify CLI only.
 

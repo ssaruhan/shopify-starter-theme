@@ -1,4 +1,4 @@
-# Papaya — Shopify Starter Theme
+# Shopify Starter Theme
 
 A minimal, opinionated Shopify Online Store 2.0 starter theme. No build tools, no frameworks — just Liquid, vanilla CSS, and Web Components.
 

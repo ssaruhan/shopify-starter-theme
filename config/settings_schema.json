@@ -1,11 +1,11 @@
 [
   {
     "name": "theme_info",
-    "theme_name": "Papaya",
+    "theme_name": "Starter",
     "theme_version": "1.0.0",
-    "theme_author": "Papaya",
-    "theme_documentation_url": "https://github.com/papaya-shop/theme",
-    "theme_support_url": "https://github.com/papaya-shop/theme/issues"
+    "theme_author": "Starter",
+    "theme_documentation_url": "",
+    "theme_support_url": ""
   },
   {
     "name": "Colors",

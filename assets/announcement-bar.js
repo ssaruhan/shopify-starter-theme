@@ -64,7 +64,7 @@ class AnnouncementBar extends HTMLElement {
    */
   getDismissKey() {
     if (this.dataset.dismissKey) {
-      return `papaya-announcement-${this.dataset.dismissKey}`;
+      return `dismissed-announcement-${this.dataset.dismissKey}`;
     }
 
     // Fallback: simple hash of text content
@@ -73,7 +73,7 @@ class AnnouncementBar extends HTMLElement {
     for (let i = 0; i < text.length; i++) {
       hash = ((hash << 5) - hash + text.charCodeAt(i)) | 0;
     }
-    return `papaya-announcement-${hash}`;
+    return `dismissed-announcement-${hash}`;
   }
 }
 
